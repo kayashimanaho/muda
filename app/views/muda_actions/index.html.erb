@@ -1,0 +1,14 @@
+<h1>ムダポイント育成ゲーム</h1>
+
+<p>あなたの称号: <strong><%= current_user.title %></strong></p>
+<p>レベル: <strong><%= current_user.level %></strong></p>
+<p>ムダポイント合計: <strong><%= current_user.total_points %></strong></p>
+
+<hr>
+
+<h2>ムダ行動一覧</h2>
+<% @muda_actions.each do |m| %>
+  <p><%= m.content %>（<%= m.points %>pt）</p>
+<% end %>
+
+<%= link_to "ムダ行動を追加する", new_muda_action_path, class: "btn btn-primary" %>

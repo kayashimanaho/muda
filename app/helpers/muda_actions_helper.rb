@@ -1,0 +1,2 @@
+module MudaActionsHelper
+end
